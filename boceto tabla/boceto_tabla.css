@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+table, th, td{
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+    margin: auto;
+    letter-spacing: 1px;
+    padding: 10px;
+}
+
+table{
+    width: 80%;
+}
+
+caption {
+    font-size: 20px;
+  font-weight: bold;
+  caption-side: bottom;
+}
+th, .numero{
+    color: white;
+    background-color: #009688;
+}
+tr:hover {
+   background-color: #c7e2e0; 
+}
+
+main, tr:nth-child(2n+1){
+    background-color: #f2f2f2;
+}
+
+.Precio::before {
+     content:"$"
+}
+
